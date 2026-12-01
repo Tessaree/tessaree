@@ -1,0 +1,25 @@
+# Language & Literacy → Phonological awareness
+# Each entry below is one node. Rules: schema/node.schema.json
+# Licence: CC BY 4.0 (see LICENSE)
+
+- id: tsr.lit.pa.03
+  domain: language-literacy
+  strand: phonological-awareness
+  level: 3
+  typical_age: "4-5 years"
+  indicator: Notices when two spoken words rhyme.
+  evidence_examples:
+    - Says "cat, hat!" during play
+    - Picks the rhyming picture in a matching game
+    - Audio note of the child pointing out a rhyme in a story
+  ways_to_show:
+    - Says the rhyme aloud
+    - Points to or sorts rhyming pictures
+    - Signs or gestures a match
+  builds_towards: []
+  sources:
+    - framework: Head Start ELOF
+      ref: "TBD"
+      licence: US public domain (to confirm)
+      use: ingested
+  status: draft
