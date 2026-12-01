@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Tessaree, please cite it as below."
+title: "Tessaree: an open map of child development from birth to age 8"
+type: dataset
+authors:
+  - name: "Tessaree contributors"
+license: CC-BY-4.0
+repository-code: "https://github.com/Tessaree/tessaree"
+abstract: >-
+  Tessaree is an open, machine-readable map of child development from birth
+  to age 8. Each node describes one observable step in a strand of
+  development, in original wording, with evidence examples, ways a child can
+  show it, and links to the frameworks it draws on.
+keywords:
+  - early childhood
+  - child development
+  - learning progressions
+  - open data
