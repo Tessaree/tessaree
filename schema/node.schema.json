@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tessaree node",
+  "description": "One observable step in one strand of child development. Each YAML file in data/ holds a list of these.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "domain",
+    "strand",
+    "level",
+    "typical_age",
+    "indicator",
+    "evidence_examples",
+    "sources",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "description": "Stable code that other tools link to, e.g. tsr.lit.pa.03. Never change or reuse one.",
+      "$ref": "#/$defs/nodeId"
+    },
+    "domain": {
+      "description": "The broad area of development.",
+      "enum": [
+        "approaches-to-learning",
+        "social-emotional",
+        "language-literacy",
+        "cognition",
+        "perceptual-motor-physical"
+      ]
+    },
+    "strand": {
+      "description": "A thread of development within the domain, e.g. phonological-awareness.",
+      "$ref": "#/$defs/slug"
+    },
+    "level": {
+      "description": "Position in the strand. 1 is the earliest step.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "typical_age": {
+      "description": "Age band when this step is typically seen, e.g. \"4-5 years\" or \"18-24 months\". A typical range, never a deadline.",
+      "type": "string",
+      "pattern": "^[0-9]+-[0-9]+ (months|years)$"
+    },
+    "indicator": {
+      "description": "One sentence, in original wording, describing what the child does.",
+      "$ref": "#/$defs/text"
+    },
+    "evidence_examples": {
+      "description": "What a teacher might see, hear or collect.",
+      "$ref": "#/$defs/textList",
+      "minItems": 1
+    },
+    "ways_to_show": {
+      "description": "Different ways a child can demonstrate this step (Universal Design for Learning).",
+      "$ref": "#/$defs/textList"
+    },
+    "builds_towards": {
+      "description": "IDs of nodes this step leads on to.",
+      "$ref": "#/$defs/idList"
+    },
+    "relates_to": {
+      "description": "IDs of related nodes in other strands or domains.",
+      "$ref": "#/$defs/idList"
+    },
+    "next_steps": {
+      "description": "Activity ideas that support progress towards the next level.",
+      "$ref": "#/$defs/textList"
+    },
+    "sources": {
+      "description": "Each framework this node draws on. At least one is required.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "crosswalks": {
+      "description": "Matching IDs in other frameworks, keyed by framework, e.g. learning_commons or elof.",
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "anyOf": [
+          { "$ref": "#/$defs/text" },
+          { "$ref": "#/$defs/textList", "minItems": 1 }
+        ]
+      }
+    },
+    "status": {
+      "description": "draft until a reviewer has checked it.",
+      "enum": ["draft", "reviewed"]
+    },
+    "reviewed_by": {
+      "description": "Names of the people who reviewed this node.",
+      "$ref": "#/$defs/textList"
+    }
+  },
+  "if": {
+    "properties": { "status": { "const": "reviewed" } },
+    "required": ["status"]
+  },
+  "then": {
+    "required": ["reviewed_by"],
+    "properties": { "reviewed_by": { "minItems": 1 } }
+  },
+  "$defs": {
+    "nodeId": {
+      "type": "string",
+      "pattern": "^tsr\\.[a-z]+\\.[a-z]+\\.[0-9]{2,}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z]+(-[a-z]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "textList": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/text" },
+      "uniqueItems": true
+    },
+    "idList": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/nodeId" },
+      "uniqueItems": true
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["framework", "ref", "licence", "use"],
+      "properties": {
+        "framework": {
+          "description": "Name of the framework, as listed in LICENCES.md.",
+          "$ref": "#/$defs/text"
+        },
+        "ref": {
+          "description": "Where in the framework: a goal ID, section or page. \"TBD\" until looked up.",
+          "$ref": "#/$defs/text"
+        },
+        "licence": {
+          "description": "The framework's licence terms, as recorded in LICENCES.md.",
+          "$ref": "#/$defs/text"
+        },
+        "use": {
+          "description": "ingested: its IDs and structure may be used. cited-only: named as a reference, nothing taken from it.",
+          "enum": ["ingested", "cited-only"]
+        }
+      },
+      "if": {
+        "properties": { "use": { "const": "ingested" } },
+        "required": ["use"]
+      },
+      "then": {
+        "properties": {
+          "framework": {
+            "description": "Only these four frameworks may be ingested (see LICENCES.md).",
+            "enum": [
+              "Head Start ELOF",
+              "Development Matters",
+              "EYLF V2.0",
+              "Learning Commons Knowledge Graph"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
