@@ -1,0 +1,15 @@
+source_id,title,publisher,country,url,version,licence,attribution,status,terms_checked,notes
+elof,Head Start Early Learning Outcomes Framework: Ages Birth to Five,"U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start",US,https://headstart.gov/sites/default/files/pdf/elof-ohs-framework.pdf,2015 (PDF re-issued with an Office of Head Start letter dated 4 September 2026),"US federal publication, likely public domain (confirmation from the Office of Head Start pending)","Head Start Early Learning Outcomes Framework: Ages Birth to Five (2015). U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start.",ingest,,Downloaded 2026-12-08. PDF SHA-256 caa8628af4fc67dd391c49b25d82137952693154a803adde7c4802e0e1c6d4e8. The PDF has no copyright or licence statement. Page numbers in source_items are the printed page numbers (PDF page = printed page + 4).
+development-matters,Development Matters,Department for Education,GB-ENG,,,Open Government Licence v3.0,,ingest,,Include the OGL attribution line when ingested.
+eylf-v2,Early Years Learning Framework (EYLF) V2.0,,AU,,2.0,"CC BY 4.0, except photos and trademarks",,ingest,,Ingest with citation.
+learning-commons-kg,Learning Commons Knowledge Graph,Learning Commons,,,,CC BY 4.0,,ingest,,Reuse its IDs for K-3 standards.
+acara-numeracy-v3,National Numeracy Learning Progression v3,ACARA,AU,,3,CC BY 4.0 per the PDF; other ACARA pages say non-commercial,,check_first,,Cite only until ACARA confirms.
+acara-literacy,National Literacy Learning Progression,ACARA,AU,,,CC BY-NC 4.0,,cite_only,,
+te-whariki,Te Whāriki,,NZ,,,CC BY-NC 4.0,,cite_only,,
+who-gsed,Global Scales for Early Development (GSED),World Health Organization,,,,CC BY-NC-SA 3.0 IGO,,cite_only,,
+learning-trajectories,Learning Trajectories (Clements & Sarama),,US,,,All rights reserved,,cite_only,,Ask permission.
+birth-to-5-matters,Birth to 5 Matters,,GB-ENG,,,All rights reserved; software needs a licence,,cite_only,,
+drdp,Desired Results Developmental Profile (DRDP),,US,,,Copyrighted / commercial,,cite_only,,
+ts-gold,Teaching Strategies GOLD,Teaching Strategies,US,,,Copyrighted / commercial,,cite_only,,
+ncmps-montessori,NCMPS Montessori materials,NCMPS,US,,,Copyrighted; DERS is paid,,cite_only,,Possible partner.
+us-state-standards,"Florida, California and other US state early learning standards",,US,,,Not yet checked,,check_first,,Check each state before ingesting; give each its own row when used.

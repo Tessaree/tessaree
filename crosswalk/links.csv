@@ -1,0 +1,714 @@
+source_item_id,node_id,link_type,status,proposed_by,reason
+elof-it-atl-1-prog-00-09m,tsn-atl-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-1-prog-08-18m,tsn-atl-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-1-prog-16-36m,tsn-atl-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-1-ind-36m-01,tsn-atl-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-1-ind-36m-02,tsn-atl-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-2-prog-00-09m,tsn-atl-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-2-prog-08-18m,tsn-atl-0009,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-2-prog-08-18m,tsn-atl-0010,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-2-prog-16-36m,tsn-atl-0021,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-2-prog-16-36m,tsn-atl-0022,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-2-ind-36m-01,tsn-atl-0023,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-2-ind-36m-02,tsn-atl-0022,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-2-ind-36m-02,tsn-atl-0024,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-2-ind-36m-03,tsn-atl-0025,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-3-prog-00-09m,tsn-atl-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-3-prog-08-18m,tsn-atl-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-3-prog-16-36m,tsn-atl-0026,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-3-ind-36m-01,tsn-atl-0027,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-3-ind-36m-02,tsn-atl-0028,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-3-ind-36m-03,tsn-atl-0029,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-4-prog-00-09m,tsn-atl-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-4-prog-08-18m,tsn-atl-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-4-prog-16-36m,tsn-atl-0030,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-4-prog-16-36m,tsn-atl-0031,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-4-ind-36m-01,tsn-atl-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-4-ind-36m-02,tsn-atl-0032,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-5-prog-00-09m,tsn-atl-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-5-prog-08-18m,tsn-atl-0013,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-5-prog-16-36m,tsn-atl-0033,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-5-prog-16-36m,tsn-atl-0034,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-5-ind-36m-01,tsn-atl-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-5-ind-36m-02,tsn-atl-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-5-ind-36m-03,tsn-atl-0030,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-ATL 4, which describes the same step."
+elof-it-atl-6-prog-00-09m,tsn-atl-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-6-prog-08-18m,tsn-atl-0014,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-6-prog-08-18m,tsn-atl-0015,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-6-prog-16-36m,tsn-atl-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-6-ind-36m-01,tsn-atl-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-6-ind-36m-02,tsn-atl-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-6-ind-36m-03,tsn-atl-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-6-ind-36m-04,tsn-atl-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-7-prog-00-09m,tsn-atl-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-7-prog-08-18m,tsn-atl-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-7-prog-16-36m,tsn-atl-0041,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-7-prog-16-36m,tsn-atl-0042,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-7-prog-16-36m,tsn-atl-0043,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-7-ind-36m-01,tsn-atl-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-7-ind-36m-02,tsn-atl-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-7-ind-36m-03,tsn-atl-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-8-prog-00-09m,tsn-atl-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-8-prog-08-18m,tsn-atl-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-8-prog-16-36m,tsn-atl-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-8-ind-36m-01,tsn-atl-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-8-ind-36m-02,tsn-atl-0040,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-ATL 6, which describes the same step."
+elof-it-atl-8-ind-36m-03,tsn-atl-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-9-prog-00-09m,tsn-atl-0018,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-atl-9-prog-08-18m,tsn-atl-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-9-prog-16-36m,tsn-atl-0048,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-9-prog-16-36m,tsn-atl-0049,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-atl-9-ind-36m-01,tsn-atl-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-atl-9-ind-36m-02,tsn-atl-0049,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-1-prog-36-48m,tsn-atl-0051,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-1-prog-48-60m,tsn-atl-0064,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-1-prog-48-60m,tsn-atl-0066,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-1-ind-60m-01,tsn-atl-0065,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-1-ind-60m-02,tsn-atl-0066,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-1-ind-60m-03,tsn-atl-0067,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-2-prog-36-48m,tsn-atl-0052,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-2-prog-48-60m,tsn-atl-0068,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-2-ind-60m-01,tsn-atl-0068,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-2-ind-60m-01,tsn-atl-0069,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-2-ind-60m-02,tsn-atl-0068,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-2-ind-60m-03,tsn-atl-0070,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-3-prog-36-48m,tsn-atl-0053,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-3-prog-48-60m,tsn-atl-0071,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-3-prog-48-60m,tsn-atl-0072,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-3-ind-60m-01,tsn-atl-0071,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-3-ind-60m-02,tsn-atl-0072,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-prog-36-48m,tsn-atl-0054,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-prog-48-60m,tsn-atl-0073,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-ind-60m-01,tsn-atl-0074,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-ind-60m-02,tsn-atl-0075,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-ind-60m-03,tsn-atl-0076,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-ind-60m-04,tsn-atl-0077,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-4-ind-60m-05,tsn-atl-0078,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-5-prog-36-48m,tsn-atl-0055,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-5-prog-48-60m,tsn-atl-0079,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-5-ind-60m-01,tsn-atl-0080,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-5-ind-60m-02,tsn-atl-0081,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-5-ind-60m-03,tsn-atl-0082,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-5-ind-60m-04,tsn-atl-0083,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-6-prog-36-48m,tsn-atl-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-6-prog-48-60m,tsn-atl-0084,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-6-ind-60m-01,tsn-atl-0085,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-6-ind-60m-02,tsn-atl-0086,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-6-ind-60m-03,tsn-atl-0087,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-7-prog-36-48m,tsn-atl-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-7-prog-48-60m,tsn-atl-0088,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-7-prog-48-60m,tsn-atl-0089,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-7-ind-60m-01,tsn-atl-0089,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-7-ind-60m-02,tsn-atl-0090,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-8-prog-36-48m,tsn-atl-0058,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-8-prog-48-60m,tsn-atl-0091,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-8-ind-60m-01,tsn-atl-0092,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-8-ind-60m-02,tsn-atl-0093,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-8-ind-60m-03,tsn-atl-0094,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-9-prog-36-48m,tsn-atl-0059,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-9-prog-48-60m,tsn-atl-0095,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-9-prog-48-60m,tsn-atl-0096,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-atl-9-ind-60m-01,tsn-atl-0096,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-9-ind-60m-02,tsn-atl-0097,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-9-ind-60m-03,tsn-atl-0098,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-10-prog-36-48m,tsn-atl-0060,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-10-prog-48-60m,tsn-atl-0099,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-10-ind-60m-01,tsn-atl-0099,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-10-ind-60m-02,tsn-atl-0100,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-10-ind-60m-03,tsn-atl-0101,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-10-ind-60m-04,tsn-atl-0102,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-11-prog-36-48m,tsn-atl-0061,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-11-prog-48-60m,tsn-atl-0103,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-11-ind-60m-01,tsn-atl-0104,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-11-ind-60m-02,tsn-atl-0105,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-11-ind-60m-03,tsn-atl-0106,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-12-prog-36-48m,tsn-atl-0062,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-12-prog-48-60m,tsn-atl-0107,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-12-ind-60m-01,tsn-atl-0108,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-12-ind-60m-02,tsn-atl-0109,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-12-ind-60m-03,tsn-atl-0110,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-13-prog-36-48m,tsn-atl-0063,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-13-prog-48-60m,tsn-atl-0111,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-13-ind-60m-01,tsn-atl-0112,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-13-ind-60m-02,tsn-atl-0113,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-atl-13-ind-60m-03,tsn-atl-0050,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-1-prog-00-09m,tsn-sed-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-1-prog-08-18m,tsn-sed-0013,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-1-prog-08-18m,tsn-sed-0014,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-1-prog-16-36m,tsn-sed-0029,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-1-prog-16-36m,tsn-sed-0030,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-1-ind-36m-01,tsn-sed-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-1-ind-36m-02,tsn-sed-0030,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-2-prog-00-09m,tsn-sed-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-2-prog-08-18m,tsn-sed-0015,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-2-prog-16-36m,tsn-sed-0032,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-2-prog-16-36m,tsn-sed-0033,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-2-ind-36m-01,tsn-sed-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-2-ind-36m-02,tsn-sed-0032,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-3-prog-00-09m,tsn-sed-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-3-prog-08-18m,tsn-sed-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-3-prog-16-36m,tsn-sed-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-3-ind-36m-01,tsn-sed-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-3-ind-36m-02,tsn-sed-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-4-prog-00-09m,tsn-sed-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-4-prog-08-18m,tsn-sed-0017,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-4-prog-08-18m,tsn-sed-0018,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-4-prog-16-36m,tsn-sed-0037,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-4-prog-16-36m,tsn-sed-0038,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-4-ind-36m-01,tsn-sed-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-4-ind-36m-02,tsn-sed-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-5-prog-00-09m,tsn-sed-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-5-prog-08-18m,tsn-sed-0019,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-5-prog-08-18m,tsn-sed-0020,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-5-prog-16-36m,tsn-sed-0040,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-5-prog-16-36m,tsn-sed-0041,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-5-ind-36m-01,tsn-sed-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-5-ind-36m-02,tsn-sed-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-5-ind-36m-03,tsn-sed-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-6-prog-00-09m,tsn-sed-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-6-prog-08-18m,tsn-sed-0021,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-6-prog-16-36m,tsn-sed-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-6-ind-36m-01,tsn-sed-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-6-ind-36m-02,tsn-sed-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-7-prog-00-09m,tsn-sed-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-7-prog-08-18m,tsn-sed-0022,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-7-prog-16-36m,tsn-sed-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-7-ind-36m-01,tsn-sed-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-7-ind-36m-02,tsn-sed-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-7-ind-36m-03,tsn-sed-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-8-prog-00-09m,tsn-sed-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-8-prog-08-18m,tsn-sed-0023,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-8-prog-16-36m,tsn-sed-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-8-ind-36m-01,tsn-sed-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-8-ind-36m-02,tsn-sed-0049,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-9-prog-00-09m,tsn-atl-0002,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-ATL 2, which describes the same step."
+elof-it-se-9-prog-08-18m,tsn-atl-0010,part_of,proposed,claude-code (AI draft),"The item describes several things; this node covers one of them. Shared with IT-ATL 2, which describes the same step."
+elof-it-se-9-prog-08-18m,tsn-atl-0019,part_of,proposed,claude-code (AI draft),"The item describes several things; this node covers one of them. Shared with IT-ATL 1, which describes the same step."
+elof-it-se-9-prog-16-36m,tsn-atl-0020,part_of,proposed,claude-code (AI draft),"The item describes several things; this node covers one of them. Shared with IT-ATL 1, which describes the same step."
+elof-it-se-9-prog-16-36m,tsn-sed-0050,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-9-ind-36m-01,tsn-sed-0050,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-9-ind-36m-02,tsn-sed-0051,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-10-prog-00-09m,tsn-sed-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-10-prog-08-18m,tsn-sed-0024,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-10-prog-16-36m,tsn-sed-0053,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-10-prog-16-36m,tsn-sed-0054,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-10-ind-36m-01,tsn-sed-0052,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-10-ind-36m-02,tsn-sed-0054,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-11-prog-00-09m,tsn-sed-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-11-prog-08-18m,tsn-sed-0025,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-11-prog-08-18m,tsn-sed-0026,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-11-prog-16-36m,tsn-sed-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-11-ind-36m-01,tsn-sed-0055,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-11-ind-36m-02,tsn-sed-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-11-ind-36m-03,tsn-sed-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-12-prog-00-09m,tsn-sed-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-12-prog-08-18m,tsn-sed-0027,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-12-prog-16-36m,tsn-sed-0058,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-12-prog-16-36m,tsn-sed-0059,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-se-12-ind-36m-01,tsn-sed-0060,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-12-ind-36m-02,tsn-sed-0061,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-13-prog-00-09m,tsn-sed-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-13-prog-08-18m,tsn-sed-0028,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-13-prog-16-36m,tsn-sed-0062,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-13-ind-36m-01,tsn-sed-0063,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-13-ind-36m-02,tsn-sed-0064,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-se-13-ind-36m-03,tsn-sed-0065,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-1-prog-36-48m,tsn-sed-0077,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-1-prog-36-48m,tsn-sed-0078,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-1-prog-36-48m,tsn-sed-0079,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-1-prog-48-60m,tsn-sed-0078,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-1-prog-48-60m,tsn-sed-0082,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-1-ind-60m-01,tsn-sed-0077,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-1-ind-60m-02,tsn-sed-0083,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-1-ind-60m-03,tsn-sed-0084,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-1-ind-60m-04,tsn-sed-0079,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-2-prog-36-48m,tsn-sed-0066,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-2-prog-36-48m,tsn-sed-0067,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-2-prog-48-60m,tsn-sed-0085,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-2-prog-48-60m,tsn-sed-0086,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-2-prog-48-60m,tsn-sed-0087,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-2-ind-60m-01,tsn-sed-0085,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-2-ind-60m-02,tsn-sed-0088,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-2-ind-60m-03,tsn-sed-0086,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-2-ind-60m-04,tsn-sed-0089,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-3-prog-36-48m,tsn-sed-0068,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-3-prog-36-48m,tsn-sed-0080,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-3-prog-48-60m,tsn-sed-0080,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-3-prog-48-60m,tsn-sed-0090,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-3-prog-48-60m,tsn-sed-0093,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-3-ind-60m-01,tsn-sed-0090,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-3-ind-60m-02,tsn-sed-0091,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-3-ind-60m-03,tsn-sed-0092,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-3-ind-60m-04,tsn-sed-0093,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-4-prog-36-48m,tsn-sed-0069,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-4-prog-48-60m,tsn-sed-0094,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-4-ind-60m-01,tsn-sed-0095,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-4-ind-60m-02,tsn-sed-0096,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-4-ind-60m-03,tsn-sed-0097,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-4-ind-60m-04,tsn-sed-0098,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-5-prog-36-48m,tsn-sed-0070,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-5-prog-48-60m,tsn-sed-0099,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-5-prog-48-60m,tsn-sed-0101,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-5-prog-48-60m,tsn-sed-0103,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-5-ind-60m-01,tsn-sed-0100,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-5-ind-60m-02,tsn-sed-0101,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-5-ind-60m-03,tsn-sed-0102,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-5-ind-60m-04,tsn-sed-0103,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-6-prog-36-48m,tsn-sed-0071,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-6-prog-36-48m,tsn-sed-0081,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-6-prog-48-60m,tsn-sed-0081,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-6-prog-48-60m,tsn-sed-0104,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-6-prog-48-60m,tsn-sed-0105,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-6-ind-60m-01,tsn-sed-0106,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-6-ind-60m-02,tsn-sed-0105,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-6-ind-60m-03,tsn-sed-0107,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-7-prog-36-48m,tsn-sed-0072,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-7-prog-48-60m,tsn-sed-0108,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-7-ind-60m-01,tsn-sed-0109,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-7-ind-60m-02,tsn-sed-0108,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-8-prog-36-48m,tsn-atl-0051,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words. Shared with P-ATL 1 (ELOF states P-SE 8 is the same as P-ATL 1).
+elof-p-se-8-prog-48-60m,tsn-atl-0064,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them. Shared with P-ATL 1 (ELOF states P-SE 8 is the same as P-ATL 1).
+elof-p-se-8-prog-48-60m,tsn-atl-0066,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them. Shared with P-ATL 1 (ELOF states P-SE 8 is the same as P-ATL 1).
+elof-p-se-8-ind-60m-01,tsn-atl-0065,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words. Shared with P-ATL 1 (ELOF states P-SE 8 is the same as P-ATL 1).
+elof-p-se-8-ind-60m-02,tsn-atl-0066,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words. Shared with P-ATL 1 (ELOF states P-SE 8 is the same as P-ATL 1).
+elof-p-se-8-ind-60m-03,tsn-atl-0067,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words. Shared with P-ATL 1 (ELOF states P-SE 8 is the same as P-ATL 1).
+elof-p-se-9-prog-36-48m,tsn-sed-0073,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-9-prog-48-60m,tsn-sed-0110,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-9-ind-60m-01,tsn-sed-0111,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-9-ind-60m-02,tsn-sed-0112,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-10-prog-36-48m,tsn-sed-0074,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-10-prog-36-48m,tsn-sed-0075,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-10-prog-48-60m,tsn-sed-0113,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-10-prog-48-60m,tsn-sed-0114,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-se-10-ind-60m-01,tsn-sed-0115,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-10-ind-60m-02,tsn-sed-0114,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-10-ind-60m-03,tsn-sed-0116,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-11-prog-36-48m,tsn-sed-0076,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-11-prog-48-60m,tsn-sed-0117,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-11-ind-60m-01,tsn-sed-0118,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-11-ind-60m-02,tsn-sed-0117,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-se-11-ind-60m-03,tsn-sed-0119,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-1-prog-00-09m,tsn-lan-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-1-prog-08-18m,tsn-lan-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-1-prog-16-36m,tsn-lan-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-1-ind-36m-01,tsn-lan-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-1-ind-36m-02,tsn-lan-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-2-prog-00-09m,tsn-lan-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-2-prog-08-18m,tsn-lan-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-2-prog-16-36m,tsn-lan-0020,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-2-ind-36m-01,tsn-lan-0021,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-2-ind-36m-02,tsn-lan-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-3-prog-00-09m,tsn-lan-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-3-prog-08-18m,tsn-lan-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-3-prog-16-36m,tsn-lan-0022,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-3-ind-36m-01,tsn-lan-0022,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-3-ind-36m-02,tsn-lan-0023,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-4-prog-00-09m,tsn-lan-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-4-prog-08-18m,tsn-lan-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-4-prog-16-36m,tsn-lan-0024,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-4-prog-16-36m,tsn-lan-0025,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-4-prog-16-36m,tsn-lan-0026,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-4-ind-36m-01,tsn-lan-0024,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-4-ind-36m-02,tsn-lan-0025,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-4-ind-36m-03,tsn-lan-0026,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-5-prog-00-09m,tsn-lan-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-5-prog-08-18m,tsn-lan-0013,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-5-prog-16-36m,tsn-lan-0027,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-5-prog-16-36m,tsn-lan-0028,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-5-prog-16-36m,tsn-lan-0029,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-5-ind-36m-01,tsn-lan-0027,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-5-ind-36m-02,tsn-lan-0028,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-5-ind-36m-03,tsn-lan-0029,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-6-prog-00-09m,tsn-lan-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-6-prog-08-18m,tsn-lan-0014,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-6-prog-16-36m,tsn-lan-0030,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-6-ind-36m-01,tsn-lan-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-6-ind-36m-02,tsn-lan-0032,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-7-prog-00-09m,tsn-lan-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-7-prog-08-18m,tsn-lan-0015,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-7-prog-16-36m,tsn-lan-0033,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-7-ind-36m-01,tsn-lan-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-7-ind-36m-02,tsn-lan-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-7-ind-36m-03,tsn-lan-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-8-prog-00-09m,tsn-lan-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-8-prog-08-18m,tsn-lan-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-8-prog-16-36m,tsn-lan-0037,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-8-ind-36m-01,tsn-lan-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-8-ind-36m-02,tsn-lan-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-8-ind-36m-03,tsn-lan-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-9-prog-00-09m,tsn-lit-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-9-prog-08-18m,tsn-lit-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-9-prog-16-36m,tsn-lit-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-9-ind-36m-01,tsn-lit-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-9-ind-36m-02,tsn-lit-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-10-prog-00-09m,tsn-lit-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-10-prog-08-18m,tsn-lit-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-10-prog-16-36m,tsn-lit-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-10-ind-36m-01,tsn-lit-0013,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-10-ind-36m-02,tsn-lit-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-11-prog-00-09m,tsn-lit-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-11-prog-08-18m,tsn-lit-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-11-prog-16-36m,tsn-lit-0014,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-11-prog-16-36m,tsn-lit-0015,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-lc-11-ind-36m-01,tsn-lit-0015,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-11-ind-36m-02,tsn-lit-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-11-ind-36m-03,tsn-lit-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-12-prog-00-09m,tsn-lit-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-12-prog-08-18m,tsn-lit-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-12-prog-16-36m,tsn-lit-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-12-ind-36m-01,tsn-lit-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-12-ind-36m-02,tsn-lit-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-12-ind-36m-03,tsn-sed-0047,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-SE 7, which describes the same step."
+elof-it-lc-13-prog-00-09m,tsn-lit-0009,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-lc-13-prog-08-18m,tsn-lit-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-13-prog-16-36m,tsn-lit-0021,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-13-ind-36m-01,tsn-lit-0022,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-13-ind-36m-02,tsn-lit-0023,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-lc-13-ind-36m-03,tsn-lit-0024,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-1-prog-36-48m,tsn-lan-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-1-prog-48-60m,tsn-lan-0050,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-1-ind-60m-01,tsn-lan-0051,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-1-ind-60m-02,tsn-lan-0052,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-2-prog-36-48m,tsn-lan-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-2-prog-48-60m,tsn-lan-0053,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-2-ind-60m-01,tsn-atl-0093,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with P-ATL 8, which describes the same step."
+elof-p-lc-2-ind-60m-02,tsn-lan-0054,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-2-ind-60m-03,tsn-lan-0055,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-2-ind-60m-04,tsn-lan-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-2-ind-60m-05,tsn-lan-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-3-prog-36-48m,tsn-lan-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-3-prog-48-60m,tsn-lan-0058,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-3-ind-60m-01,tsn-lan-0058,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-3-ind-60m-02,tsn-lan-0059,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-3-ind-60m-03,tsn-lan-0060,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-4-prog-36-48m,tsn-lan-0043,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-4-prog-36-48m,tsn-lan-0044,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-4-prog-48-60m,tsn-lan-0061,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-4-prog-48-60m,tsn-lan-0062,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-4-ind-60m-01,tsn-lan-0061,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-4-ind-60m-02,tsn-lan-0062,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-5-prog-36-48m,tsn-lan-0045,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-prog-36-48m,tsn-lan-0046,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-prog-48-60m,tsn-lan-0063,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-prog-48-60m,tsn-lan-0065,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-prog-48-60m,tsn-lan-0066,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-ind-60m-01,tsn-lan-0063,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-ind-60m-01,tsn-lan-0064,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-5-ind-60m-02,tsn-lan-0065,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-5-ind-60m-03,tsn-lan-0066,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-6-prog-36-48m,tsn-lan-0047,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-6-prog-36-48m,tsn-lan-0049,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-6-prog-48-60m,tsn-lan-0039,part_of,proposed,claude-code (AI draft),"The item describes several things; this node covers one of them. Shared with IT-LC 8, which describes the same step."
+elof-p-lc-6-prog-48-60m,tsn-lan-0049,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-6-prog-48-60m,tsn-lan-0067,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lc-6-ind-60m-01,tsn-lan-0068,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-6-ind-60m-02,tsn-lan-0069,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-6-ind-60m-03,tsn-lan-0070,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-6-ind-60m-04,tsn-lan-0071,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-prog-36-48m,tsn-lan-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-prog-48-60m,tsn-lan-0072,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-ind-60m-01,tsn-lan-0073,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-ind-60m-02,tsn-lan-0074,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-ind-60m-03,tsn-lan-0075,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-ind-60m-04,tsn-lan-0076,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lc-7-ind-60m-05,tsn-lan-0077,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-1-prog-36-48m,tsn-lit-0025,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-1-prog-36-48m,tsn-lit-0026,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-1-prog-48-60m,tsn-lit-0033,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-1-prog-48-60m,tsn-lit-0034,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-1-prog-48-60m,tsn-lit-0035,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-1-ind-60m-01,tsn-lit-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-1-ind-60m-02,tsn-lit-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-1-ind-60m-03,tsn-lit-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-2-prog-36-48m,tsn-lit-0027,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-2-prog-48-60m,tsn-lit-0039,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-2-prog-48-60m,tsn-lit-0040,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-2-ind-60m-01,tsn-lit-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-2-ind-60m-02,tsn-lit-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-2-ind-60m-03,tsn-lit-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-2-ind-60m-04,tsn-lit-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-3-prog-36-48m,tsn-lit-0028,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-3-prog-48-60m,tsn-lit-0045,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-3-prog-48-60m,tsn-lit-0047,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-3-ind-60m-01,tsn-lit-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-3-ind-60m-02,tsn-lit-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-4-prog-36-48m,tsn-lit-0029,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-4-prog-48-60m,tsn-lit-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-4-ind-60m-01,tsn-lit-0049,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-4-ind-60m-02,tsn-lit-0050,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-4-ind-60m-03,tsn-lit-0051,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-5-prog-36-48m,tsn-lit-0030,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-5-prog-36-48m,tsn-lit-0032,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-5-prog-48-60m,tsn-lit-0032,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-5-prog-48-60m,tsn-lit-0052,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-5-prog-48-60m,tsn-lit-0053,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-5-ind-60m-01,tsn-lit-0052,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-5-ind-60m-02,tsn-lit-0053,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-5-ind-60m-03,tsn-lit-0054,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-6-prog-36-48m,tsn-lit-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-6-prog-48-60m,tsn-lit-0055,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-6-prog-48-60m,tsn-lit-0056,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-lit-6-ind-60m-01,tsn-lit-0055,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-6-ind-60m-02,tsn-lit-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-6-ind-60m-03,tsn-lit-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-6-ind-60m-04,tsn-lit-0058,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-lit-6-ind-60m-05,tsn-lit-0059,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-1-prog-00-09m,tsn-cog-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-1-prog-08-18m,tsn-cog-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-1-prog-16-36m,tsn-cog-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-1-ind-36m-01,tsn-cog-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-1-ind-36m-02,tsn-cog-0021,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-2-prog-00-09m,tsn-cog-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-2-prog-08-18m,tsn-cog-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-2-prog-16-36m,tsn-cog-0022,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-c-2-prog-16-36m,tsn-cog-0023,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-c-2-ind-36m-01,tsn-cog-0024,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-2-ind-36m-02,tsn-cog-0025,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-3-prog-00-09m,tsn-cog-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-3-prog-08-18m,tsn-cog-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-3-prog-16-36m,tsn-cog-0026,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-3-ind-36m-01,tsn-cog-0027,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-3-ind-36m-02,tsn-cog-0028,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-4-prog-00-09m,tsn-cog-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-4-prog-08-18m,tsn-cog-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-4-prog-16-36m,tsn-cog-0029,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-4-ind-36m-01,tsn-cog-0030,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-4-ind-36m-02,tsn-cog-0029,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-5-prog-00-09m,tsn-cog-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-5-prog-08-18m,tsn-cog-0013,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-5-prog-16-36m,tsn-cog-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-5-ind-36m-01,tsn-cog-0032,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-5-ind-36m-02,tsn-cog-0033,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-5-ind-36m-03,tsn-cog-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-6-prog-00-09m,tsn-cog-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-6-prog-08-18m,tsn-cog-0014,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-6-prog-16-36m,tsn-cog-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-6-ind-36m-01,tsn-cog-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-6-ind-36m-02,tsn-cog-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-7-prog-00-09m,tsn-cog-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-7-prog-08-18m,tsn-cog-0015,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-7-prog-16-36m,tsn-cog-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-7-ind-36m-01,tsn-cog-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-7-ind-36m-02,tsn-cog-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-8-prog-00-09m,tsn-mat-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-8-prog-08-18m,tsn-mat-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-8-prog-16-36m,tsn-mat-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-8-ind-36m-01,tsn-mat-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-8-ind-36m-02,tsn-mat-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-8-ind-36m-03,tsn-mat-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-9-prog-00-09m,tsn-mat-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-9-prog-08-18m,tsn-mat-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-9-prog-16-36m,tsn-mat-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-9-ind-36m-01,tsn-mat-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-9-ind-36m-02,tsn-mat-0013,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-10-prog-00-09m,tsn-mat-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-10-prog-08-18m,tsn-mat-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-10-prog-16-36m,tsn-mat-0014,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-10-ind-36m-01,tsn-mat-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-10-ind-36m-02,tsn-mat-0015,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-10-ind-36m-03,tsn-mat-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-11-prog-00-09m,tsn-cog-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-11-prog-08-18m,tsn-cog-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-11-prog-16-36m,tsn-cog-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-11-ind-36m-01,tsn-cog-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-11-ind-36m-02,tsn-cog-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-12-prog-00-09m,tsn-cog-0017,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-c-12-prog-08-18m,tsn-cog-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-12-prog-16-36m,tsn-atl-0050,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with P-ATL 13, which describes the same step."
+elof-it-c-12-ind-36m-01,tsn-atl-0050,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with P-ATL 13, which describes the same step."
+elof-it-c-12-ind-36m-02,tsn-cog-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-12-ind-36m-03,tsn-lit-0017,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-LC 11, which describes the same step."
+elof-it-c-13-prog-00-09m,tsn-cog-0018,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-c-13-prog-08-18m,tsn-cog-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-13-prog-16-36m,tsn-cog-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-13-ind-36m-01,tsn-cog-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-13-ind-36m-02,tsn-cog-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-c-13-ind-36m-03,tsn-cog-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-1-prog-36-48m,tsn-mat-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-1-prog-48-60m,tsn-mat-0032,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-1-ind-60m-01,tsn-mat-0033,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-2-prog-36-48m,tsn-mat-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-2-prog-48-60m,tsn-mat-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-2-ind-60m-01,tsn-mat-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-3-prog-36-48m,tsn-mat-0020,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-3-prog-36-48m,tsn-mat-0031,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-3-prog-48-60m,tsn-mat-0031,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-3-prog-48-60m,tsn-mat-0035,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-3-ind-60m-01,tsn-mat-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-3-ind-60m-02,tsn-mat-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-3-ind-60m-03,tsn-mat-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-3-ind-60m-04,tsn-mat-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-3-ind-60m-05,tsn-mat-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-4-prog-36-48m,tsn-mat-0021,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-4-prog-36-48m,tsn-mat-0022,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-4-prog-48-60m,tsn-mat-0039,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-4-prog-48-60m,tsn-mat-0041,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-4-ind-60m-01,tsn-mat-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-4-ind-60m-02,tsn-mat-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-5-prog-36-48m,tsn-mat-0023,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-5-prog-48-60m,tsn-mat-0042,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-5-prog-48-60m,tsn-mat-0044,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-5-ind-60m-01,tsn-mat-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-5-ind-60m-02,tsn-mat-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-6-prog-36-48m,tsn-mat-0024,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-6-prog-48-60m,tsn-mat-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-6-ind-60m-01,tsn-mat-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-6-ind-60m-02,tsn-mat-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-6-ind-60m-03,tsn-mat-0048,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-6-ind-60m-03,tsn-mat-0049,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-7-prog-36-48m,tsn-mat-0025,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-7-prog-48-60m,tsn-mat-0050,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-7-ind-60m-01,tsn-mat-0051,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-7-ind-60m-02,tsn-mat-0052,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-7-ind-60m-03,tsn-mat-0053,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-8-prog-36-48m,tsn-mat-0026,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-8-prog-48-60m,tsn-mat-0054,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-8-ind-60m-01,tsn-mat-0055,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-8-ind-60m-02,tsn-mat-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-8-ind-60m-03,tsn-mat-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-9-prog-36-48m,tsn-mat-0027,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-9-prog-36-48m,tsn-mat-0028,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-9-prog-48-60m,tsn-mat-0058,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-9-ind-60m-01,tsn-mat-0059,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-9-ind-60m-02,tsn-mat-0060,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-9-ind-60m-03,tsn-mat-0061,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-9-ind-60m-04,tsn-mat-0062,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-10-prog-36-48m,tsn-mat-0029,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-10-prog-36-48m,tsn-mat-0030,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-10-prog-48-60m,tsn-mat-0063,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-10-prog-48-60m,tsn-mat-0064,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-math-10-ind-60m-01,tsn-mat-0064,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-math-10-ind-60m-02,tsn-mat-0063,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-1-prog-36-48m,tsn-cog-0049,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-1-prog-48-60m,tsn-cog-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-1-ind-60m-01,tsn-cog-0058,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-1-ind-60m-02,tsn-cog-0059,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-1-ind-60m-03,tsn-cog-0060,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-1-ind-60m-04,tsn-cog-0061,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-2-prog-36-48m,tsn-cog-0050,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-2-prog-48-60m,tsn-cog-0062,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-2-ind-60m-01,tsn-cog-0063,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-2-ind-60m-02,tsn-cog-0064,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-3-prog-36-48m,tsn-cog-0051,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-3-prog-36-48m,tsn-mat-0017,part_of,proposed,claude-code (AI draft),"The item describes several things; this node covers one of them. Shared with IT-C 10, which describes the same step."
+elof-p-sci-3-prog-48-60m,tsn-cog-0065,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-3-prog-48-60m,tsn-cog-0066,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-3-ind-60m-01,tsn-cog-0065,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-3-ind-60m-02,tsn-cog-0066,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-4-prog-36-48m,tsn-cog-0052,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-4-prog-36-48m,tsn-cog-0053,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-4-prog-48-60m,tsn-cog-0067,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-4-prog-48-60m,tsn-cog-0069,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-4-prog-48-60m,tsn-cog-0070,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-4-ind-60m-01,tsn-cog-0068,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-4-ind-60m-02,tsn-cog-0069,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-4-ind-60m-03,tsn-cog-0070,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-5-prog-36-48m,tsn-cog-0054,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-5-prog-36-48m,tsn-cog-0055,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-5-prog-48-60m,tsn-cog-0071,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-5-prog-48-60m,tsn-cog-0072,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-5-prog-48-60m,tsn-cog-0073,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-5-ind-60m-01,tsn-cog-0071,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-5-ind-60m-02,tsn-cog-0072,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-5-ind-60m-03,tsn-cog-0073,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-6-prog-36-48m,tsn-cog-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-6-prog-48-60m,tsn-cog-0074,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-6-prog-48-60m,tsn-cog-0076,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-6-prog-48-60m,tsn-cog-0077,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-sci-6-ind-60m-01,tsn-cog-0074,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-6-ind-60m-02,tsn-cog-0075,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-6-ind-60m-03,tsn-cog-0076,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-sci-6-ind-60m-04,tsn-cog-0077,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-1-prog-00-09m,tsn-phy-0001,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-1-prog-08-18m,tsn-mat-0006,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-C 10, which describes the same step."
+elof-it-pmp-1-prog-16-36m,tsn-phy-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-1-ind-36m-01,tsn-phy-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-1-ind-36m-02,tsn-phy-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-1-ind-36m-03,tsn-phy-0021,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-2-prog-00-09m,tsn-phy-0002,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-2-prog-08-18m,tsn-phy-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-2-prog-16-36m,tsn-phy-0022,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-2-ind-36m-01,tsn-phy-0023,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-2-ind-36m-02,tsn-phy-0024,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-3-prog-00-09m,tsn-phy-0003,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-3-prog-08-18m,tsn-phy-0010,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-3-prog-16-36m,tsn-phy-0025,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-3-ind-36m-01,tsn-phy-0026,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-3-ind-36m-02,tsn-phy-0027,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-4-prog-00-09m,tsn-phy-0004,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-4-prog-08-18m,tsn-phy-0011,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-4-prog-16-36m,tsn-phy-0028,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-4-ind-36m-01,tsn-phy-0029,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-4-ind-36m-02,tsn-phy-0030,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-5-prog-00-09m,tsn-phy-0005,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-5-prog-08-18m,tsn-phy-0012,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-5-prog-16-36m,tsn-phy-0031,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-pmp-5-ind-36m-01,tsn-phy-0032,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-5-ind-36m-02,tsn-phy-0031,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-6-prog-00-09m,tsn-phy-0006,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-6-prog-08-18m,tsn-phy-0013,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-6-prog-16-36m,tsn-phy-0033,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-6-ind-36m-01,tsn-phy-0034,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-6-ind-36m-02,tsn-phy-0035,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-7-prog-00-09m,tsn-phy-0007,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-7-prog-08-18m,tsn-phy-0014,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-7-prog-16-36m,tsn-phy-0036,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-7-ind-36m-01,tsn-phy-0037,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-7-ind-36m-02,tsn-phy-0038,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-8-prog-00-09m,tsn-phy-0008,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-8-prog-08-18m,tsn-phy-0015,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-8-prog-16-36m,tsn-phy-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-8-ind-36m-01,tsn-phy-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-8-ind-36m-02,tsn-phy-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-8-ind-36m-03,tsn-phy-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-9-prog-00-09m,tsn-phy-0016,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-pmp-9-prog-08-18m,tsn-phy-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-9-prog-16-36m,tsn-phy-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-9-ind-36m-01,tsn-phy-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-9-ind-36m-02,tsn-phy-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-10-prog-00-09m,tsn-phy-0044,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-pmp-10-prog-08-18m,tsn-phy-0044,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-pmp-10-prog-16-36m,tsn-phy-0044,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-pmp-10-prog-16-36m,tsn-phy-0045,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-pmp-10-ind-36m-01,tsn-phy-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-10-ind-36m-02,tsn-phy-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-11-prog-00-09m,tsn-phy-0017,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
+elof-it-pmp-11-prog-08-18m,tsn-phy-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-11-prog-16-36m,tsn-phy-0046,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-pmp-11-prog-16-36m,tsn-phy-0048,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-it-pmp-11-ind-36m-01,tsn-phy-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-11-ind-36m-02,tsn-phy-0048,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-it-pmp-11-ind-36m-03,tsn-phy-0049,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-1-prog-36-48m,tsn-phy-0050,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-1-prog-36-48m,tsn-phy-0051,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-1-prog-48-60m,tsn-phy-0057,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-1-prog-48-60m,tsn-phy-0058,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-1-prog-48-60m,tsn-phy-0060,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-1-ind-60m-01,tsn-phy-0057,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-1-ind-60m-02,tsn-phy-0059,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-1-ind-60m-03,tsn-phy-0060,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-2-prog-36-48m,tsn-phy-0052,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-2-prog-48-60m,tsn-phy-0061,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-2-prog-48-60m,tsn-phy-0064,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
+elof-p-pmp-2-ind-60m-01,tsn-phy-0061,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-2-ind-60m-02,tsn-phy-0062,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-2-ind-60m-03,tsn-phy-0063,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-2-ind-60m-04,tsn-phy-0064,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-3-prog-36-48m,tsn-phy-0053,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-3-prog-48-60m,tsn-phy-0065,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-3-ind-60m-01,tsn-phy-0066,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-3-ind-60m-02,tsn-phy-0067,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-3-ind-60m-03,tsn-phy-0068,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-4-prog-36-48m,tsn-phy-0054,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-4-prog-48-60m,tsn-phy-0069,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-4-ind-60m-01,tsn-phy-0070,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-4-ind-60m-02,tsn-phy-0071,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-5-prog-36-48m,tsn-phy-0055,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-5-prog-48-60m,tsn-phy-0072,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-5-ind-60m-01,tsn-phy-0073,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-5-ind-60m-02,tsn-phy-0072,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-5-ind-60m-03,tsn-phy-0074,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-6-prog-36-48m,tsn-phy-0056,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-6-prog-48-60m,tsn-phy-0075,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-6-ind-60m-01,tsn-phy-0076,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
+elof-p-pmp-6-ind-60m-02,tsn-phy-0077,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.

@@ -1,5 +1,10 @@
 # Sources
 
+`registry.csv` lists every framework Tessaree draws on: one row each, with its
+licence, how to credit it, and its status (ingest, check_first or cite_only).
+Framework wording itself lives in `../source_items/`, and only for sources
+with status ingest.
+
 Working notes about the frameworks Tessaree draws on: which document and
 version was read, its section and goal IDs, and how they map to Tessaree nodes.
 
