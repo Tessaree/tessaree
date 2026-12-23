@@ -3,9 +3,9 @@
 An open, machine-readable map of child development from birth to age 8.
 
 Tessaree describes development as a series of small, observable steps ("nodes"),
-grouped into domains and strands. Each step says what a child typically does,
-what a teacher might see, different ways a child can show it, and which
-frameworks it draws on. Ages are typical bands, never deadlines: every child
+grouped into domains and strands. Each step says what a child typically does and
+which frameworks it draws on. Examples of what a teacher might see, and
+different ways a child can show each step, are not added yet. Ages are typical bands, never deadlines: every child
 grows at their own pace.
 
 > **Status:** early setup (working towards v0.1). The first framework, the
@@ -120,7 +120,9 @@ You may reuse, adapt and build on the data for any purpose, including
 commercial use, as long as you credit Tessaree. See [CITATION.cff](CITATION.cff)
 for how to cite it.
 
-Every indicator in Tessaree is original wording. Where a node draws on a
+Tessaree's own steps (`spine/nodes.csv`) are original wording. The framework
+items in `source_items/` are copied word for word from their publishers and
+keep their own terms, recorded in [LICENCES.md](LICENCES.md). Where a node draws on a
 published framework, the framework is listed in that node's `sources`, with its
 licence and whether it was ingested or only cited. [LICENCES.md](LICENCES.md)
 records each framework's terms. Naming a framework as a source does not mean
