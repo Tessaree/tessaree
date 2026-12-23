@@ -1,0 +1,3 @@
+# Downloaded framework PDFs are not stored in the repository
+*.pdf
+__pycache__/
