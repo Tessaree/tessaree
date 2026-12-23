@@ -9,8 +9,9 @@ repository-code: "https://github.com/Tessaree/tessaree"
 abstract: >-
   Tessaree is an open, machine-readable map of child development from birth
   to age 8. Each node describes one observable step in a strand of
-  development, in original wording, with evidence examples, ways a child can
-  show it, and links to the frameworks it draws on.
+  development, in original wording, with links to the frameworks it draws on.
+  We are working towards adding evidence examples and ways a child can show
+  each step.
 keywords:
   - early childhood
   - child development
