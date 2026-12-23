@@ -4,14 +4,21 @@ An open, machine-readable map of child development from birth to age 8.
 
 Tessaree describes development as a series of small, observable steps ("nodes"),
 grouped into domains and strands. Each step says what a child typically does and
-which frameworks it draws on. Examples of what a teacher might see, and
-different ways a child can show each step, are not added yet. Ages are typical bands, never deadlines: every child
-grows at their own pace.
+which frameworks it draws on. Ages are typical bands, never deadlines: every
+child grows at their own pace.
 
 > **Status:** early setup (working towards v0.1). The first framework, the
 > Head Start ELOF (birth to 5), has been loaded, and a first draft of
 > Tessaree's own steps has been made from it. Everything is still a draft
 > until a person reviews and approves it.
+
+## What we're working towards
+
+This part is aspirational and not in the map yet. We want each step to also
+show:
+
+- what a teacher might see;
+- different ways a child can show it.
 
 ## How Tessaree is organised: three layers
 
