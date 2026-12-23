@@ -54,7 +54,6 @@ elof-it-atl-8-prog-16-36m,tsn-atl-0045,same_as,proposed,claude-code (AI draft),T
 elof-it-atl-8-ind-36m-01,tsn-atl-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-atl-8-ind-36m-02,tsn-atl-0040,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-ATL 6, which describes the same step."
 elof-it-atl-8-ind-36m-03,tsn-atl-0047,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
-elof-it-atl-9-prog-00-09m,tsn-atl-0018,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-atl-9-prog-08-18m,tsn-atl-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-atl-9-prog-16-36m,tsn-atl-0048,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
 elof-it-atl-9-prog-16-36m,tsn-atl-0049,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
@@ -359,7 +358,6 @@ elof-it-lc-12-prog-16-36m,tsn-lit-0018,same_as,proposed,claude-code (AI draft),T
 elof-it-lc-12-ind-36m-01,tsn-lit-0019,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-lc-12-ind-36m-02,tsn-lit-0020,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-lc-12-ind-36m-03,tsn-sed-0047,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-SE 7, which describes the same step."
-elof-it-lc-13-prog-00-09m,tsn-lit-0009,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-lc-13-prog-08-18m,tsn-lit-0009,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-lc-13-prog-16-36m,tsn-lit-0021,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-lc-13-ind-36m-01,tsn-lit-0022,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
@@ -512,13 +510,11 @@ elof-it-c-11-prog-08-18m,tsn-cog-0016,same_as,proposed,claude-code (AI draft),Th
 elof-it-c-11-prog-16-36m,tsn-cog-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-c-11-ind-36m-01,tsn-cog-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-c-11-ind-36m-02,tsn-cog-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
-elof-it-c-12-prog-00-09m,tsn-cog-0017,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-c-12-prog-08-18m,tsn-cog-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-c-12-prog-16-36m,tsn-atl-0050,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with P-ATL 13, which describes the same step."
 elof-it-c-12-ind-36m-01,tsn-atl-0050,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with P-ATL 13, which describes the same step."
 elof-it-c-12-ind-36m-02,tsn-cog-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-c-12-ind-36m-03,tsn-lit-0017,same_as,proposed,claude-code (AI draft),"The node restates this item's step in plain words. Shared with IT-LC 11, which describes the same step."
-elof-it-c-13-prog-00-09m,tsn-cog-0018,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-c-13-prog-08-18m,tsn-cog-0018,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-c-13-prog-16-36m,tsn-cog-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-c-13-ind-36m-01,tsn-cog-0046,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
@@ -661,18 +657,14 @@ elof-it-pmp-8-prog-16-36m,tsn-phy-0039,same_as,proposed,claude-code (AI draft),T
 elof-it-pmp-8-ind-36m-01,tsn-phy-0039,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-8-ind-36m-02,tsn-phy-0040,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-8-ind-36m-03,tsn-phy-0041,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
-elof-it-pmp-9-prog-00-09m,tsn-phy-0016,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-pmp-9-prog-08-18m,tsn-phy-0016,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-9-prog-16-36m,tsn-phy-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-9-ind-36m-01,tsn-phy-0042,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-9-ind-36m-02,tsn-phy-0043,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
-elof-it-pmp-10-prog-00-09m,tsn-phy-0044,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
-elof-it-pmp-10-prog-08-18m,tsn-phy-0044,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-pmp-10-prog-16-36m,tsn-phy-0044,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
 elof-it-pmp-10-prog-16-36m,tsn-phy-0045,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
 elof-it-pmp-10-ind-36m-01,tsn-phy-0044,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-10-ind-36m-02,tsn-phy-0045,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
-elof-it-pmp-11-prog-00-09m,tsn-phy-0017,builds_toward,proposed,claude-code (AI draft),ELOF marks this band 'Emerging'; this node is the next step it describes.
 elof-it-pmp-11-prog-08-18m,tsn-phy-0017,same_as,proposed,claude-code (AI draft),The node restates this item's step in plain words.
 elof-it-pmp-11-prog-16-36m,tsn-phy-0046,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
 elof-it-pmp-11-prog-16-36m,tsn-phy-0048,part_of,proposed,claude-code (AI draft),The item describes several things; this node covers one of them.
