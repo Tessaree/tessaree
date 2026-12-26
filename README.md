@@ -1,6 +1,7 @@
 # Tessaree
 
-An open, machine-readable map of child development from birth to age 8.
+An open, machine-readable map of child development, starting with birth to
+age 5 and working towards age 18.
 
 Tessaree describes development as a series of small, observable steps ("nodes"),
 grouped into domains and strands. Each step says what a child typically does and
