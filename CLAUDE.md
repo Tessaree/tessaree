@@ -1,6 +1,7 @@
 # Tessaree
 
-Tessaree is an open, machine-readable map of child development from birth to age 8.
+Tessaree is an open, machine-readable map of child development, starting with birth to age 5
+and working towards age 18. The long-term aim is to grow it across ages.
 Data is CC BY 4.0. Code is MIT. Owner: Sara (non-technical founder; explain changes in plain English).
 
 ## Layers

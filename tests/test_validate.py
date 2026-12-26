@@ -147,8 +147,8 @@ class TestAgeRules(Fixture):
         self.items["elof"][0]["age_years"] = "3"
         self.assertError("years are for display")
 
-    def test_beyond_age_eight_rejected(self):
-        self.nodes[0]["age_max_months"] = "200"
+    def test_beyond_age_eighteen_rejected(self):
+        self.nodes[0]["age_max_months"] = "240"
         self.assertError("beyond")
 
 

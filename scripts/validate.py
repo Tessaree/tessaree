@@ -39,7 +39,7 @@ USE_FOR_STATUS = {"ingest": "ingested", "check_first": "cited-only", "cite_only"
 NODE_STATUSES = {"draft", "approved"}
 LINK_TYPES = {"same_as", "part_of", "builds_toward"}
 LINK_STATUSES = {"proposed", "approved"}
-MAX_AGE_MONTHS = 108  # birth to the end of age 8
+MAX_AGE_MONTHS = 228  # birth to the end of age 18
 OVERLAP_WORDS = 6
 
 REGISTRY_COLUMNS = ["source_id", "title", "publisher", "country", "url", "version",
@@ -110,7 +110,7 @@ def whole_months(value, where, field, rep):
         return None
     n = int(v)
     if n > MAX_AGE_MONTHS:
-        rep.error(where, f"{field} {n} is beyond {MAX_AGE_MONTHS} months (age 8)")
+        rep.error(where, f"{field} {n} is beyond {MAX_AGE_MONTHS} months (age 18)")
     return n
 
 
